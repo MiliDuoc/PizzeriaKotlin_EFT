@@ -1,24 +1,28 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
-
-**/build/
-
-**/build/
+# Android Studio y Gradle
 .gradle/
 .idea/
-.kotlin/
+**/build/
 local.properties
 *.iml
+*.apk
+*.aab
+
+# Documentos y materiales de entrega
+*.docx
+*.doc
+*.pdf
+*.pptx
+*.xlsx
+*.mp4
+*.mov
+*.zip
+
+# Guiones y archivos auxiliares
+Guion*
+guion*
+preparar_entrega_EFT.ps1
+# Archivos auxiliares de la entrega
+Evidencias_EFT/
+GUION_VIDEO_EFT.docx
+capturar_pantalla_EFT.ps1
+preparar_entrega_EFT.ps1
